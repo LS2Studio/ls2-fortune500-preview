@@ -57,3 +57,7 @@ input,select,textarea{width:100%;padding:12px;border:1px solid var(--line);font:
 @media(prefers-reduced-motion:reduce){#snow{display:none}}
 @media(max-width:820px){.grid3,.grid2,.grid4{grid-template-columns:1fr}.creds{grid-template-columns:1fr 1fr}nav.main{margin-left:0}}
 :focus-visible{outline:3px solid var(--champagne);outline-offset:2px}
+
+@media(max-width:820px){table{display:block;overflow-x:auto}}
+html,body{overflow-x:hidden}
+img{max-width:100%}
